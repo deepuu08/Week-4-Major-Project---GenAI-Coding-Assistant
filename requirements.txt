@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+openai>=1.50
+python-dotenv>=1.0
+pypdf>=5.0
+chromadb>=0.5
+Pillow>=10.0
